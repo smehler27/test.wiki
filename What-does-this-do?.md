@@ -1,0 +1,1 @@
+If you create a new page, what does it do?
